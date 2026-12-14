@@ -2,7 +2,9 @@
 2. Mở Command Prompt (Admin) và nhập lệnh dùng key cài đặt chung của Microsoft để mở khóa lên bản Pro:cmd
 
 ```powershell
+slmgr /dlv
 slmgr /ipk xxxx-xxxx-xxxxx-xxxxx
+slmgr /ato
 ```
 
 Hãy thận trọng khi sử dụng mã.

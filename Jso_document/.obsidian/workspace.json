@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/4UTech/Script activate Office/Latest.md",
+                "file": "02 - Work/4UTech/Script activate Window/Latest.md",
                 "mode": "preview",
                 "source": false
               },
@@ -22,21 +22,48 @@
             }
           },
           {
+            "id": "c7cf7aeb529345a6",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 - Work/4UTech/Quy Trình 5 bước nâng cấp bằng key OEM Pro.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Quy Trình 5 bước nâng cấp bằng key OEM Pro"
+            }
+          },
+          {
             "id": "ffe9de2964e1bd71",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/Kiro/Tài liệu hạ tầng/Proxmox + Pfsense cho VPS sinh viên.md",
+                "file": "02 - Work/Kiro/Tài liệu các gói thuê/Bảng gói thuê VPS cho sinh viên và người dùng phổ thông.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Proxmox + Pfsense cho VPS sinh viên"
+              "title": "Bảng gói thuê VPS cho sinh viên và người dùng phổ thông"
+            }
+          },
+          {
+            "id": "b0cf176ae68b1ecf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02 - Work/4UTech/Hướng dẫn kỹ thuật lấy IID.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Hướng dẫn kỹ thuật lấy IID"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -126,13 +153,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00 - HomeLab/HomeLab - MOC.md",
+                "file": "02 - Work/4UTech/Script activate Window/Latest.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of HomeLab - MOC"
+              "title": "Outline"
             }
           },
           {
@@ -199,12 +226,11 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 286.5,
-    "collapsed": true
+    "width": 286.5
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -222,17 +248,24 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "ffe9de2964e1bd71",
+  "active": "83eafe195978e53f",
   "lastOpenFiles": [
-    "02 - Work/Kiro/Những gì cần chuẩn bị.md",
+    "02 - Work/4UTech/Quy Trình 5 bước nâng cấp bằng key OEM Pro.md",
+    "02 - Work/4UTech/Script activate Window/Latest.md",
+    "02 - Work/4UTech/Hướng dẫn kỹ thuật lấy IID.md",
+    "02 - Work/Kiro/Tài liệu các gói thuê/Bảng gói thuê VPS cho sinh viên và người dùng phổ thông.md",
+    "02 - Work/4UTech/Gỡ key Office.md",
+    "02 - Work/4UTech/Ghi Chú.md",
+    "02 - Work/4UTech/Script activate Window/Kích hoạt bằng cách lấy Product key.md",
+    "02 - Work/4UTech/Untitled.md",
+    "02 - Work/4UTech/Script activate Office/Latest.md",
     "02 - Work/Kiro/Tài liệu hạ tầng/Proxmox + Pfsense cho VPS sinh viên.md",
+    "02 - Work/Kiro/Tài liệu các gói thuê",
+    "02 - Work/Kiro/Tài liệu hạ tầng/Untitled.md",
+    "02 - Work/Kiro/Những gì cần chuẩn bị.md",
     "02 - Work/Kiro/Tài liệu hạ tầng",
     "02 - Work/4UTech/Bán đồ/HP Elite Book.md",
     "02 - Work/Kiro",
-    "02 - Work/4UTech/Script activate Window/Latest.md",
-    "02 - Work/4UTech/Ghi Chú.md",
-    "02 - Work/4UTech/Gỡ key Office.md",
-    "02 - Work/4UTech/Hướng dẫn kỹ thuật lấy IID.md",
     "02 - Work/4UTech/Sale Sản Phẩm.md",
     "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Config Proxmox.md",
     "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Increase VM disk size.md",
@@ -240,10 +273,6 @@
     "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Pasted image 20240302122621.png",
     "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Proxmox.md",
     "02 - Work/4UTech/Sale Laptop.md",
-    "02 - Work/4UTech/Quy Trình 5 bước nâng cấp bằng key OEM Pro.md",
-    "02 - Work/4UTech/Untitled.md",
-    "02 - Work/4UTech/Script activate Office/Latest.md",
-    "02 - Work/4UTech/Script activate Window/Kích hoạt bằng cách lấy Product key.md",
     "02 - Work/4UTech/Bán đồ",
     "02 - Work/4UTech/Script activate Office",
     "02 - Work/4UTech/Script activate Window",
@@ -256,8 +285,6 @@
     "00 - HomeLab/Network/VPN + DNS Flow.md",
     "00 - HomeLab/HomeLab - MOC.md",
     "05 - Excalidraw/Drawing 2026-08-21 21.18.38.excalidraw.md",
-    "00 - HomeLab/Network/NetWork Flow.md",
-    "00 - HomeLab/Monitoring/GLPA Stack.md",
     "00 - HomeLab/Monitoring",
     "02 - Work/Freelance/Teaching/resources/attachments/Exit_program.png",
     "02 - Work/Freelance/Teaching/resources/attachments/Load_data_from_file.png",
@@ -269,7 +296,6 @@
     "02 - Work/Freelance/Teaching/resources/attachments/Search_Players_By_Partial_Name.png",
     "02 - Work/Freelance/Teaching/resources/attachments",
     "02 - Work/Freelance/Teaching/resources",
-    "06 - Projects/Active/Untitled",
     "Untitled.canvas",
     "01 - HomeLab/Home Server Infrastructure/Proxmox and Pf sense config.canvas",
     "06 - Projects/Airlines Magament System/Untitled.canvas",
