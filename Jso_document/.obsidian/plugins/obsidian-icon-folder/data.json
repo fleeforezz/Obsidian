@@ -6,11 +6,11 @@
     "emojiStyle": "native",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiNotepadText",
       "BoBxStats",
       "LiNotebookPen",
       "LiSquareFunction",
-      "LiHardHat",
-      "LiNetwork"
+      "LiHardHat"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -38,15 +38,16 @@
   "06 - Projects": "FarPaperPlane",
   "99 - Other": "FarHardDrive",
   "07 - Resources": "BoBxBox",
-  "00 - HomeLab": "BoBxServer",
-  "01 - School": "LiSchool2",
-  "02 - Work": "BoBxShoppingBag",
   "04 - Self_Learning": "FarNoteSticky",
-  "00 - HomeLab/Services": "BoBxCategoryAlt",
-  "00 - HomeLab/Network": "LiNetwork",
-  "00 - HomeLab/Runbooks": "LiSquareFunction",
-  "00 - HomeLab/Hardware": "LiHardHat",
-  "00 - HomeLab/Change_Logs": "LiNotebookPen",
   "99 - Other/Old-Stuff/Home Server Infrastructure": "RaFizzingFlask",
-  "00 - HomeLab/Monitoring": "BoBxStats"
+  "01 - HomeLab": "BoBxServer",
+  "01 - HomeLab/Change_Logs": "LiNotebookPen",
+  "01 - HomeLab/Monitoring": "BoBxStats",
+  "01 - HomeLab/Hardware": "LiHardHat",
+  "01 - HomeLab/Network": "LiNetwork",
+  "01 - HomeLab/Runbooks": "LiSquareFunction",
+  "01 - HomeLab/Services": "BoBxCategoryAlt",
+  "02 - School": "LiSchool2",
+  "03 - Work": "BoBxShoppingBag",
+  "00 - Notes": "LiNotepadText"
 }

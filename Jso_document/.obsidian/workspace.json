@@ -13,26 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/4UTech/Script activate Window/Windows_Activation_Support_Manager.md",
+                "file": "03 - Work/4UTech/Script activate Office/Lệnh getIID bằng CMD.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Windows_Activation_Support_Manager"
-            }
-          },
-          {
-            "id": "7b480033087bfee9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "02 - Work/4UTech/Script activate Window/Latest.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Latest"
+              "title": "Lệnh getIID bằng CMD"
             }
           },
           {
@@ -41,57 +27,58 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/4UTech/Quy Trình 5 bước nâng cấp bằng key OEM Pro.md",
+                "file": "03 - Work/4UTech/Ghi Chú.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Quy Trình 5 bước nâng cấp bằng key OEM Pro"
+              "title": "Ghi Chú"
             }
           },
           {
-            "id": "ffe9de2964e1bd71",
+            "id": "e8979826e0249e2e",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/Kiro/Tài liệu các gói thuê/Bảng gói thuê VPS cho sinh viên và người dùng phổ thông.md",
+                "file": "03 - Work/4UTech/Quy trình báo giá cho khách.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Bảng gói thuê VPS cho sinh viên và người dùng phổ thông"
+              "title": "Quy trình báo giá cho khách"
             }
           },
           {
-            "id": "b0cf176ae68b1ecf",
+            "id": "dc4e6799604a4462",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/4UTech/Hướng dẫn kỹ thuật lấy IID.md",
+                "file": "03 - Work/4UTech/Mẫu báo giá khách.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hướng dẫn kỹ thuật lấy IID"
+              "title": "Mẫu báo giá khách"
             }
           },
           {
-            "id": "0711e72f17e89122",
+            "id": "046a1fe6754ba36a",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "02 - Work/4UTech/Gỡ key Office.md",
+                "file": "03 - Work/4UTech/Script activate Office/Latest.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Gỡ key Office"
+              "title": "Latest"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -150,8 +137,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 268.5,
-    "collapsed": true
+    "width": 268.5
   },
   "right": {
     "id": "32bbfc717621d88e",
@@ -182,7 +168,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "02 - Work/4UTech/Script activate Window/Windows_Activation_Support_Manager.md",
+                "file": "03 - Work/4UTech/Ghi Chú.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -277,54 +263,54 @@
       "templater-obsidian:Templater": false
     }
   },
-  "active": "52ff700ee3b1be47",
+  "active": "c7cf7aeb529345a6",
   "lastOpenFiles": [
-    "02 - Work/4UTech/Script activate Window/Latest.md",
-    "02 - Work/4UTech/Quy Trình 5 bước nâng cấp bằng key OEM Pro.md",
-    "02 - Work/4UTech/Script activate Window/Windows_Activation_Support_Manager.md",
-    "02 - Work/4UTech/Script activate Window/Kích hoạt bằng cách lấy Product key.md",
-    "02 - Work/4UTech/Script activate Office/Latest.md",
-    "02 - Work/4UTech/Sale Sản Phẩm.md",
-    "02 - Work/Kiro/Tài liệu các gói thuê/Bảng gói thuê VPS cho sinh viên và người dùng phổ thông.md",
-    "02 - Work/4UTech/Gỡ key Office.md",
-    "02 - Work/4UTech/Hướng dẫn kỹ thuật lấy IID.md",
-    "02 - Work/4UTech/Ghi Chú.md",
-    "02 - Work/4UTech/Untitled.md",
-    "02 - Work/Kiro/Tài liệu hạ tầng/Proxmox + Pfsense cho VPS sinh viên.md",
-    "02 - Work/Kiro/Tài liệu các gói thuê",
-    "02 - Work/Kiro/Tài liệu hạ tầng/Untitled.md",
-    "02 - Work/Kiro/Những gì cần chuẩn bị.md",
-    "02 - Work/Kiro/Tài liệu hạ tầng",
-    "02 - Work/4UTech/Bán đồ/HP Elite Book.md",
-    "02 - Work/Kiro",
-    "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Config Proxmox.md",
-    "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Increase VM disk size.md",
+    "03 - Work/4UTech/Quy trình báo giá cho khách.md",
+    "04 - Self_Learning/HomeLab_Services/Automation/n8n/n8n.md",
+    "04 - Self_Learning/HomeLab_Services/HomeLab Services.md",
+    "00 - Notes/Untitled 1.md",
+    "04 - Self_Learning/HomeLab_Services/Web Server/Caddy/Caddy.md",
+    "04 - Self_Learning/HomeLab_Services/Web Server/Caddy",
+    "04 - Self_Learning/HomeLab_Services/Security & Auth/Authentik/Authentik.md",
+    "04 - Self_Learning/HomeLab_Services/Security & Auth/Authentik",
+    "04 - Self_Learning/HomeLab_Services/Security & Auth",
+    "04 - Self_Learning/HomeLab_Services/Secret Manager/Vaultwarden/Vaultwarden.md",
+    "04 - Self_Learning/HomeLab_Services/Secret Manager/Vaultwarden",
+    "04 - Self_Learning/HomeLab_Services/Network/Cloudflare Tunnel/Cloudflare Tunnel.md",
+    "04 - Self_Learning/HomeLab_Services/Network/Cloudflare Tunnel",
+    "04 - Self_Learning/HomeLab_Services/Network/AdGuard Home/AdGuard Home.md",
+    "04 - Self_Learning/HomeLab_Services/Network/AdGuard Home",
+    "04 - Self_Learning/HomeLab_Services/Monitoring/cAdvisor/cAdvisor.md",
+    "04 - Self_Learning/HomeLab_Services/Monitoring/cAdvisor",
+    "04 - Self_Learning/HomeLab_Services/Media/Jellyseerr/Jellyseerr.md",
+    "04 - Self_Learning/HomeLab_Services/Media/Jellyseerr",
+    "04 - Self_Learning/HomeLab_Services/Media/Radarr/Radarr.md",
+    "04 - Self_Learning/HomeLab_Services/Media/Radarr",
+    "04 - Self_Learning/HomeLab_Services/Media/Sonarr/Sonarr.md",
+    "04 - Self_Learning/HomeLab_Services/Media/Sonarr",
+    "04 - Self_Learning/HomeLab_Services/NVR/Scrypted/Scrypted.md",
+    "04 - Self_Learning/HomeLab_Services/Database/Redis/Redis.md",
+    "04 - Self_Learning/HomeLab_Services/Database/PostgreSQL/PostgreSQL.md",
+    "04 - Self_Learning/HomeLab_Services/Database/MySQL/MySQL.md",
+    "04 - Self_Learning/HomeLab_Services/Containerize/Dockge/Dockge.md",
+    "04 - Self_Learning/HomeLab_Services/AI/Open WebUI/Open WebUI.md",
+    "00 - Notes/Untitled.md",
+    "04 - Self_Learning/HomeLab_Services/Containerize/Watchtower/Watchtower.md",
+    "04 - Self_Learning/HomeLab_Services/Containerize/Watchtower/Watch Tower.md",
+    "04 - Self_Learning/HomeLab_Services/Database/MySQL/Pasted image 20240302101545.png",
+    "04 - Self_Learning/HomeLab_Services/Database/MySQL/Install MySQL.md",
+    "04 - Self_Learning/HomeLab_Services/Monitoring/Node Exporter/Node Exporter.md",
+    "04 - Self_Learning/HomeLab_Services/OS & System control/Windows Server/Windows Server generate licence.md",
+    "04 - Self_Learning/HomeLab_Services/OS & System control/Windows Server/Window Server generate licence.md",
+    "04 - Self_Learning/HomeLab_Services/Development/Jenkins/Images/Pasted image 20240601115032.png",
+    "04 - Self_Learning/HomeLab_Services/Development/Jenkins/Images/Pasted image 20240601171522.png",
+    "04 - Self_Learning/HomeLab_Services/Development/Jenkins/Images/Pasted image 20240601171457.png",
+    "04 - Self_Learning/HomeLab_Services/Development/Jenkins/Images/Pasted image 20240601114954.png",
+    "04 - Self_Learning/HomeLab_Services/Development/Jenkins/Images/Pasted image 20240601114754.png",
+    "03 - Work/4UTech/attachments/Pasted image 20261216155039.png",
     "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Pasted image 20240302122643.png",
     "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Pasted image 20240302122621.png",
-    "04 - Self_Learning/HomeLab_Services/OS & System control/Proxmox/Proxmox.md",
-    "02 - Work/4UTech/Sale Laptop.md",
-    "02 - Work/4UTech/Bán đồ",
-    "02 - Work/4UTech/Script activate Office",
-    "02 - Work/4UTech/Script activate Window",
-    "02 - Work/4UTech/Trình tự nhận đơn.md",
-    "02 - Work/4UTech",
-    "04 - Self_Learning/HomeLab_Services/OS & System control/Linux Command/NFS Client.md",
-    "04 - Self_Learning/HomeLab_Services/OS & System control/Linux Command/Network.md",
-    "99 - Other/System Tweaks/WSL/Install WSL.md",
-    "06 - Projects/Active/HomeLab-Upgrade/Tasks.md",
-    "00 - HomeLab/Network/VPN + DNS Flow.md",
-    "00 - HomeLab/HomeLab - MOC.md",
-    "00 - HomeLab/Monitoring",
-    "02 - Work/Freelance/Teaching/resources/attachments/Exit_program.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/Load_data_from_file.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/Save_To_File.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/List_PLayer_By_Position.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/Update_Player.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/Remove_Player_By_ID.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/Add_New_Player.png",
-    "02 - Work/Freelance/Teaching/resources/attachments/Search_Players_By_Partial_Name.png",
-    "02 - Work/Freelance/Teaching/resources/attachments",
-    "02 - Work/Freelance/Teaching/resources",
+    "03 - Work/Freelance/Teaching/resources/attachments/Exit_program.png",
     "Untitled.canvas",
     "01 - HomeLab/Home Server Infrastructure/Proxmox and Pf sense config.canvas",
     "06 - Projects/Airlines Magament System/Untitled.canvas",
